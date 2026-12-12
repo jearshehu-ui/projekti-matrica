@@ -15,9 +15,9 @@ bool mbledh(const Matrix& a, const Matrix& b, Matrix& rez) {
         return false;
     }
     rez = krijoMatrice(a.rreshta, a.kolona);
-    for (int i = 0; i < a.rreshta; i++) {
-        for (int j = 0; j < a.kolona; j++) {
-            rez.v[i][j] = a.v[i][j] + b.v[i][j];
+    for (int rr = 0; rr < a.rreshta; rr++) {
+        for (int kol = 0; kol < a.kolona; kol++) {
+            rez.v[rr][kol] = a.v[rr][kol] + b.v[rr][kol];
         }
     }
     return true;
@@ -31,9 +31,9 @@ bool zbrit(const Matrix& a, const Matrix& b, Matrix& rez) {
         return false;
     }
     rez = krijoMatrice(a.rreshta, a.kolona);
-    for (int i = 0; i < a.rreshta; i++) {
-        for (int j = 0; j < a.kolona; j++) {
-            rez.v[i][j] = a.v[i][j] - b.v[i][j];
+    for (int rr = 0; rr < a.rreshta; rr++) {
+        for (int kol = 0; kol < a.kolona; kol++) {
+            rez.v[rr][kol] = a.v[rr][kol] - b.v[rr][kol];
         }
     }
     return true;
