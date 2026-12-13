@@ -36,7 +36,7 @@ void lexoMatrice(Matrix& m) {
 // Shfaq matricën në ekran.
 void shfaqMatrice(const Matrix& m) {
     if (m.rreshta == 0 || m.kolona == 0) {
-        cout << "Matrica është e zbrazët.\n";
+        cout << "Matrica nuk është lexuar ende. Zgjidh 1 ose 2 nga menuja.\n";
         return;
     }
     for (int i = 0; i < m.rreshta; i++) {
