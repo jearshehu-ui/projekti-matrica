@@ -25,10 +25,10 @@ Matrix krijoMatrice(int rreshta, int kolona) {
 
 // Kërkon nga përdoruesi të shkruajë numrat e matricës.
 void lexoMatrice(Matrix& m) {
-    for (int i = 0; i < m.rreshta; i++) {
-        cout << "Rreshti " << i + 1 << " (" << m.kolona << " numra): ";
-        for (int j = 0; j < m.kolona; j++) {
-            cin >> m.v[i][j];
+     for (int rr = 0; rr < m.rreshta; rr++) {
+        cout << "Rreshti " << rr + 1 << " (" << m.kolona << " numra): ";
+        for (int kol = 0; kol < m.kolona; kol++) {
+            cin >> m.v[rr][kol];
         }
     }
 }
@@ -39,9 +39,9 @@ void shfaqMatrice(const Matrix& m) {
         cout << "Matrica është e zbrazët.\n";
         return;
     }
-    for (int i = 0; i < m.rreshta; i++) {
-        for (int j = 0; j < m.kolona; j++) {
-            cout << setw(8) << m.v[i][j];
+        for (int rr = 0; rr < m.rreshta; rr++) {
+        for (int kol = 0; kol < m.kolona; kol++) {
+            cout << setw(8) << m.v[rr][kol];
         }
         cout << "\n";
     }
