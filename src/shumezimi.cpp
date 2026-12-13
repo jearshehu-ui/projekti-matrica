@@ -10,12 +10,13 @@ bool shumezo(const Matrix& a, const Matrix& b, Matrix& rez) {
         return false;
     }
     rez = krijoMatrice(a.rreshta, b.kolona);
-    for (int i = 0; i < a.rreshta; i++) {
-        for (int j = 0; j < b.kolona; j++) {
-            for (int k = 0; k < a.kolona; k++) {
-                rez.v[i][j] += a.v[i][k] * b.v[k][j];
+       for (int rr = 0; rr < a.rreshta; rr++) {
+        for (int kol = 0; kol < b.kolona; kol++) {
+            for (int m = 0; m < a.kolona; m++) {
+                rez.v[rr][kol] += a.v[rr][m] * b.v[m][kol];
             }
         }
+    }
     }
     return true;
 }
