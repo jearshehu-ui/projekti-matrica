@@ -26,6 +26,16 @@ Matrix shumezoMeNumer(const Matrix& a, double k) {
     for (int i = 0; i < a.rreshta; i++) {
         for (int j = 0; j < a.kolona; j++) {
             rez.v[i][j] = a.v[i][j] * k;
+
+            
+// Kthen A * A (matrica shumëzohet me vetveten).
+// Funksionon vetëm për matrica katrore (rreshta = kolona).
+bool fuqia(const Matrix& a, Matrix& rez) {
+    if (a.rreshta != a.kolona) {
+        return false;
+    }
+    return shumezo(a, a, rez);
+}
         }
     }
     return rez;
