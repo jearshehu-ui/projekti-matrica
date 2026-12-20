@@ -25,14 +25,14 @@ Matrix pyetPerMatrice(const string& emri) {
 
 void shfaqMenune() {
     cout << "\n=== Kalkulatori i Matricave ===\n";
-    cout << "1. Lexo matricën A\n";
-    cout << "2. Lexo matricën B\n";
+    cout << "1. Lexo matricen A\n";
+    cout << "2. Lexo matricen B\n";
     cout << "3. Shfaq A dhe B\n";
     cout << "4. A + B\n";
     cout << "5. A - B\n";
     cout << "6. A * B\n";
     cout << "7. Transpozo A\n";
-    cout << "8. Shumëzo A me një numër\n";
+    cout << "8. Shumezo A me nje numer\n";
     cout << "0. Dil\n";
     cout << "Zgjedhja: ";
 }
